@@ -19,7 +19,7 @@ FRICTION = 140.0           # px/s^2, natural deceleration when coasting
 TURN_RATE = 3.0            # radians/s at full steering, scales down at low speed
 BOOST_MULTIPLIER = 1.35    # top speed during a boost (260 -> ~350 px/s)
 BOOST_ACCEL = 1.5          # stronger acceleration during a boost, so it kicks in quickly
-BOOST_DURATION = 10.0      # seconds -- earned by a correct answer at the end of a lap
+BOOST_DURATION = 5.0      # seconds -- earned by a correct answer at the end of a lap
 WALL_GRIP = 0.8            # fraction of the along-wall speed kept after a scrape
 
 
